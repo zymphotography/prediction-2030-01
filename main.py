@@ -1,4 +1,4 @@
-line = "By 2030 your fridge will order the groceries, judge the leftovers, and still forget the one thing you needed."
+line = "By 2030 your fridge will order the groceries, judge the leftovers, and still forget the one thing you actually needed."
 print(line)
 try:
     import os
